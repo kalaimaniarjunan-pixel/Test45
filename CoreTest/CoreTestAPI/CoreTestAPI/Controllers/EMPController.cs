@@ -9,7 +9,7 @@ namespace CoreTestAPI.Controllers
     // public class WeatherForecastController : ControllerBase
 
     //[ApiController]
-    //[Route("[controller]")]
+    //[Route("[controller]")]   
 
     [ApiController]
     //[Route("api/[EMP]")]
