@@ -1,0 +1,33 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "CoreTestAPI",
+    "version": "1.0"
+  },
+  "paths": {
+    "/EMP": {
+      "get": {
+        "tags": [
+          "EMP"
+        ],
+        "operationId": "Empkalai",
+        "parameters": [
+          {
+            "name": "empid",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

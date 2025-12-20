@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\controllers\\empcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\repositores\\repositordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\repositores\\repositordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\repositores\\iemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\repositores\\iemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\coretestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\coretestapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\model\\employees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\dbcontexts\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\dbcontexts\\dbaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|c:\\users\\admin\\desktop\\interview tutorials\\coretest\\coretestapi\\coretestapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43CF4791-9A35-4858-83A8-CA96E2226322}|CoreTestAPI\\CoreTestAPI.csproj|solutionrelative:coretestapi\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employees.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Model\\Employees.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Model\\Employees.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Model\\Employees.cs",
+              "RelativeToolTip": "CoreTestAPI\\Model\\Employees.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:32:26.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CoreTestAPI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:27:31.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEmp.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Repositores\\IEmp.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Repositores\\IEmp.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Repositores\\IEmp.cs",
+              "RelativeToolTip": "CoreTestAPI\\Repositores\\IEmp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:06:53.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CoreTestAPI.http",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\CoreTestAPI.http",
+              "RelativeDocumentMoniker": "CoreTestAPI\\CoreTestAPI.http",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\CoreTestAPI.http",
+              "RelativeToolTip": "CoreTestAPI\\CoreTestAPI.http",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-16T17:17:08.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Program.cs",
+              "RelativeToolTip": "CoreTestAPI\\Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAewCAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:06:53.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EMPController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\EMPController.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Controllers\\EMPController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\EMPController.cs",
+              "RelativeToolTip": "CoreTestAPI\\Controllers\\EMPController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T17:03:35.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Repositordata.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Repositores\\Repositordata.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Repositores\\Repositordata.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Repositores\\Repositordata.cs",
+              "RelativeToolTip": "CoreTestAPI\\Repositores\\Repositordata.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:30:03.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DBAccess.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\DBContexts\\DBAccess.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\DBContexts\\DBAccess.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\DBContexts\\DBAccess.cs",
+              "RelativeToolTip": "CoreTestAPI\\DBContexts\\DBAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T11:32:28.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CoreTestAPI\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Interview Tutorials\\CoreTest\\CoreTestAPI\\CoreTestAPI\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CoreTestAPI\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:02:48.504Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

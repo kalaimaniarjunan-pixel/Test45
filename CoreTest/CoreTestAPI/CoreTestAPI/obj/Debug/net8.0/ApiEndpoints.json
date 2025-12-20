@@ -1,0 +1,19 @@
+[
+  {
+    "ContainingType": "CoreTestAPI.Controllers.EMPController",
+    "Method": "Get",
+    "RelativePath": "EMP",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "empid",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [],
+    "EndpointName": "Empkalai"
+  }
+]
